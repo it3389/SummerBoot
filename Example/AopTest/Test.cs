@@ -1,4 +1,4 @@
-﻿
+
 using System;
 using System.Linq;
 using System.Reflection;
@@ -13,7 +13,7 @@ namespace demo.Service
         public virtual void Execute()
         {
 
-            Console.WriteLine("Hello Kitty!");
+            Console.WriteLine("你好");
 
         }
     }
